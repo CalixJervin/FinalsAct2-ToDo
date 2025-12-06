@@ -1,10 +1,10 @@
 import { createApp } from 'vue'
-import './style.css' // (Keep your existing css import)
+import './style.css' 
 import App from './App.vue'
-import router from './router' // <--- IMPORT THE ROUTER
+import router from './router'
 
 const app = createApp(App)
 
-app.use(router) // <--- PLUG IT IN HERE
+app.use(router) 
 
 app.mount('#app')

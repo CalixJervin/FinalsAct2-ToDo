@@ -36,9 +36,9 @@ const data = {
   },
   navMain: [
     { title: "Today", url: "/today", icon: Calendar },
-    { title: "Upcoming", url: "/upcoming", icon: CalendarDays },
+    //{ title: "Upcoming", url: "/upcoming", icon: CalendarDays }, temporarily removed Suggestion ni kuya
     { title: "Done", url: "/done", icon: CheckCircle2 },
-    { title: "Missed", url: "/missed", icon: AlertCircle },
+    //{ title: "Missed", url: "/missed", icon: AlertCircle }, temporarily removed Suggestion ni kuya
   ],
 }
 
@@ -59,19 +59,16 @@ const data = {
     </div>
 
     <SidebarContent>
-      
-      
-
       <SidebarGroup>
         <SidebarGroupLabel>Filters</SidebarGroupLabel>
         <SidebarGroupContent>
           <SidebarMenu>
             <SidebarMenuItem v-for="item in data.navMain" :key="item.title">
               <SidebarMenuButton as-child :isActive="$route.path === item.url">
-                <a :href="item.url">
+                <RouterLink :to="item.url">
                   <component :is="item.icon" />
                   <span>{{ item.title }}</span>
-                </a>
+                </RouterLink>
               </SidebarMenuButton>
             </SidebarMenuItem>
           </SidebarMenu>
