@@ -11,7 +11,7 @@ export const store = reactive({
   // 1. UPDATE DATA: Add empty descriptions to your starter tasks so TypeScript doesn't complain
   todayTasks: [
     { id: 1, title: 'IM Act 2', description: 'Tulong Kebin', createdAt: new Date().toISOString() },
-    { id: 2, title: 'IM Act 3', description: 'Tulong Kebin', createdAt: new Date().toISOString() }
+    { id: 2, title: 'IM Act 3', description: 'Tulong Kebinasdasd', createdAt: new Date().toISOString() }
   ] as Task[],
 
   upcomingTasks: [
