@@ -3,9 +3,9 @@ import type { SidebarProps } from '@/components/ui/sidebar'
 
 import { 
   Calendar, 
-  CalendarDays, 
+  //CalendarDays, 
   CheckCircle2, 
-  AlertCircle, 
+  //AlertCircle, 
   Plus 
 } from 'lucide-vue-next'
 import DatePicker from '@/components/DatePicker.vue'
